@@ -1,0 +1,39 @@
+# Environment variables
+.env
+
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+venv/
+env/
+ENV/
+
+# Jupyter Notebook
+.ipynb_checkpoints
+*.ipynb_checkpoints/
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# OS
+.DS_Store
+Thumbs.db
+
+# MindsDB
+mindsdb.log
+mindsdb_storage/
+
+# Data (if you add large files)
+# data/*.csv
+
+# Demo outputs
+screenshots/
+videos/
+*.mp4
+*.mov
